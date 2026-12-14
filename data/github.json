@@ -1,0 +1,56 @@
+{
+  "username": "vaibhavshinde8265",
+  "name": "Vaibhav Shinde",
+  "public_repos": 5,
+  "followers": 2,
+  "following": 2,
+  "total_stars": 0,
+  "total_forks": 0,
+  "languages": {
+    "Java": 3,
+    "HTML": 1
+  },
+  "repos": [
+    {
+      "name": "core_java",
+      "description": "",
+      "language": "Java",
+      "stars": 0,
+      "forks": 0,
+      "updated_at": "2026-11-12T00:00:00Z"
+    },
+    {
+      "name": "Hibernate",
+      "description": "",
+      "language": "Java",
+      "stars": 0,
+      "forks": 0,
+      "updated_at": "2026-10-24T00:00:00Z"
+    },
+    {
+      "name": "Product-Management-System",
+      "description": "A Java-based application for managing product details with CRUD operations.",
+      "language": "Java",
+      "stars": 0,
+      "forks": 0,
+      "updated_at": "2026-10-19T00:00:00Z"
+    },
+    {
+      "name": "html",
+      "description": "",
+      "language": "HTML",
+      "stars": 0,
+      "forks": 0,
+      "updated_at": "2026-10-09T00:00:00Z"
+    },
+    {
+      "name": "JavaScript",
+      "description": "",
+      "language": "Code",
+      "stars": 0,
+      "forks": 0,
+      "updated_at": "2026-09-25T00:00:00Z"
+    }
+  ],
+  "fetched_at": "2026-12-14T13:20:00+00:00"
+}
