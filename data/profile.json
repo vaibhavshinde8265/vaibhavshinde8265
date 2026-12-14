@@ -1,0 +1,65 @@
+{
+  "username": "vaibhavshinde8265",
+  "name": "Vaibhav Shinde",
+  "initials": "VS",
+  "title": "Java & Backend Developer",
+  "location": "Pune, IN",
+  "lat": 18.52,
+  "lon": 73.86,
+  "roles": [
+    "Java & Backend Developer",
+    "Hibernate & Spring Boot Builder",
+    "Enterprise CRUD Architect"
+  ],
+  "subtitle": "India • Core Java • Hibernate ORM • Backend Systems",
+  "terminal_cmd": "./init_profile.sh --lang=java --mode=2050",
+  "neofetch": [
+    ["Role", "Java & Backend Developer"],
+    ["Focus", "Spring Boot · REST APIs · Microservices"],
+    ["Core Java", "OOP · Collections · Exceptions · Streams"],
+    ["Persistence", "Hibernate ORM · JPA · JDBC · MySQL"],
+    ["Web Layer", "HTML5 · CSS3 · JavaScript"],
+    ["Flagship", "Product-Management-System (Java CRUD)"],
+    ["Tooling", "IntelliJ IDEA · Eclipse · Maven · Git"],
+    ["Mission", "Clean Architecture · Scalable JVM Code"]
+  ],
+  "tech_stack": [
+    {"name": "Java", "category": "core"},
+    {"name": "OOP", "category": "core"},
+    {"name": "Collections", "category": "core"},
+    {"name": "JDBC", "category": "core"},
+    {"name": "Streams", "category": "core"},
+    {"name": "Hibernate", "category": "backend"},
+    {"name": "JPA", "category": "backend"},
+    {"name": "Spring Boot", "category": "backend"},
+    {"name": "REST API", "category": "backend"},
+    {"name": "Maven", "category": "backend"},
+    {"name": "MySQL", "category": "database"},
+    {"name": "SQL", "category": "database"},
+    {"name": "CRUD", "category": "database"},
+    {"name": "HTML5", "category": "frontend"},
+    {"name": "CSS3", "category": "frontend"},
+    {"name": "JavaScript", "category": "frontend"},
+    {"name": "Git", "category": "tools"},
+    {"name": "GitHub", "category": "tools"},
+    {"name": "IntelliJ", "category": "tools"},
+    {"name": "VS Code", "category": "tools"}
+  ],
+  "featured_repos": [
+    {
+      "name": "Product-Management-System",
+      "lang": "Java",
+      "desc": "Java CRUD application for inventory & product lifecycle management."
+    },
+    {
+      "name": "Hibernate",
+      "lang": "Java",
+      "desc": "ORM entity mapping, session management & database persistence."
+    },
+    {
+      "name": "core_java",
+      "lang": "Java",
+      "desc": "Core Java foundations: OOP, collections, exception handling & logic."
+    }
+  ]
+}
