@@ -1,23 +1,32 @@
 {
   "username": "vaibhavshinde8265",
-  "name": "Vaibhav Shinde",
-  "public_repos": 5,
+  "name": "vaibhavshinde8265",
+  "public_repos": 6,
   "followers": 2,
   "following": 2,
   "total_stars": 0,
   "total_forks": 0,
   "languages": {
+    "Python": 1,
     "Java": 3,
     "HTML": 1
   },
   "repos": [
+    {
+      "name": "vaibhavshinde8265",
+      "description": "",
+      "language": "Python",
+      "stars": 0,
+      "forks": 0,
+      "updated_at": "2026-12-14T13:58:32Z"
+    },
     {
       "name": "core_java",
       "description": "",
       "language": "Java",
       "stars": 0,
       "forks": 0,
-      "updated_at": "2026-11-12T00:00:00Z"
+      "updated_at": "2026-11-10T13:27:45Z"
     },
     {
       "name": "Hibernate",
@@ -25,7 +34,7 @@
       "language": "Java",
       "stars": 0,
       "forks": 0,
-      "updated_at": "2026-10-24T00:00:00Z"
+      "updated_at": "2026-10-24T09:48:19Z"
     },
     {
       "name": "Product-Management-System",
@@ -33,7 +42,7 @@
       "language": "Java",
       "stars": 0,
       "forks": 0,
-      "updated_at": "2026-10-19T00:00:00Z"
+      "updated_at": "2026-10-19T04:43:01Z"
     },
     {
       "name": "html",
@@ -41,7 +50,7 @@
       "language": "HTML",
       "stars": 0,
       "forks": 0,
-      "updated_at": "2026-10-09T00:00:00Z"
+      "updated_at": "2026-10-09T18:49:29Z"
     },
     {
       "name": "JavaScript",
@@ -49,8 +58,8 @@
       "language": "Code",
       "stars": 0,
       "forks": 0,
-      "updated_at": "2026-09-25T00:00:00Z"
+      "updated_at": "2026-09-25T12:52:39Z"
     }
   ],
-  "fetched_at": "2026-12-14T13:20:00+00:00"
+  "fetched_at": "2026-12-14T14:01:22.853367+00:00"
 }
