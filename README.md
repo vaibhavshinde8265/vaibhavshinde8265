@@ -1,16 +1,35 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**vaibhavshinde8265/vaibhavshinde8265** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<img src="./header.svg?v=1" width="860" alt="Vaibhav Shinde — Java & Backend Developer" />
 
-Here are some ideas to get you started:
+<table>
+  <tr>
+    <td valign="top" align="center">
+      <img src="./ascii-portrait.svg?v=1" width="370" alt="Java ASCII Emblem" />
+    </td>
+    <td valign="top" align="center">
+      <img src="./info-card.svg?v=1" width="490" alt="Developer System Info" />
+    </td>
+  </tr>
+</table>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<table>
+  <tr>
+    <td valign="top" align="center">
+      <img src="./globe.svg?v=1" width="430" alt="3D Rotating Globe" />
+    </td>
+    <td valign="top" align="center">
+      <img src="./tech-sphere.svg?v=1" width="430" alt="3D Java Tech Stack Sphere" />
+    </td>
+  </tr>
+</table>
+
+<img src="./featured-projects.svg?v=1" width="860" alt="Featured Java Repositories" />
+
+<img src="./github-activity.svg?v=1" width="860" alt="GitHub Activity Dashboard" />
+
+<img src="./contrib-skyline.svg?v=1" width="860" alt="3D Contribution Skyline" />
+
+<img src="./contrib-heatmap.svg?v=1" width="860" alt="Contribution Heatmap" />
+
+</div>
