@@ -1,0 +1,48 @@
+name: Update 2050 Java Profile SVGs
+
+on:
+  schedule:
+    - cron: "0 0 * * *"
+  push:
+    branches:
+      - main
+    paths:
+      - "data/profile.json"
+      - "scripts/**"
+      - ".github/workflows/update-profile.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-profile:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Fetch live GitHub stats
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python scripts/fetch_data.py
+
+      - name: Render profile SVGs
+        run: python scripts/render_profile.py
+
+      - name: Commit updated SVGs
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/github.json data/contributions.json *.svg
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: refresh live Java profile SVGs"
+            git push
+          else
+            echo "No profile changes to commit."
+          fi
