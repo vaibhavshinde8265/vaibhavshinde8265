@@ -1467,12 +1467,16 @@
     {
       "date": "2026-12-14",
       "count": 10
+    },
+    {
+      "date": "2026-12-15",
+      "count": 0
     }
   ],
   "current_streak": 1,
   "longest_streak": 7,
   "active_days": 33,
-  "total_days": 366,
+  "total_days": 367,
   "best_day": {
     "date": "2026-12-14",
     "count": 10
