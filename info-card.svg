@@ -32,9 +32,9 @@
 
   <rect x="174" y="340" width="142" height="54" rx="8" fill="#11161f" stroke="#30363d"/>
   <text x="186" y="361" fill="#8b949e" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5">NETWORK</text>
-  <text x="186" y="382" fill="#58a6ff" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" font-weight="700">2 fol · 2 ing</text>
+  <text x="186" y="382" fill="#58a6ff" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" font-weight="700">2 fol · 3 ing</text>
 
   <rect x="324" y="340" width="142" height="54" rx="8" fill="#11161f" stroke="#30363d"/>
   <text x="336" y="361" fill="#8b949e" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5">STREAK</text>
-  <text x="336" y="382" fill="#f89820" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" font-weight="700">1d now · 7d best</text>
+  <text x="336" y="382" fill="#f89820" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" font-weight="700">0d now · 7d best</text>
 </svg>
